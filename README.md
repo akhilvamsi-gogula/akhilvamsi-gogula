@@ -4,7 +4,7 @@
 
 **Senior Software Quality Architect · AI & Test Automation Lead**
 
-Bavaria, Germany · English: business fluent · German: B2 ([CEFR](https://www.coe.int/en/web/common-european-framework-reference-languages))
+Bavaria, Germany · English: business fluent · German: B2+ ([CEFR](https://www.coe.int/en/web/common-european-framework-reference-languages))
 
 **Open to Software Quality Architect, QA Lead and AI Test Lead roles in Germany**
 
